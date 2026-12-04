@@ -33,7 +33,7 @@
     sections.forEach(function (s) {
       if (s.section.offsetTop <= marker) current = s;
     });
-    var atBottom = window.innerHeight + window.scrollY >= document.body.scrollHeight - 4;
+    var atBottom = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.body.scrollHeight - 4;
     if (atBottom) current = sections[sections.length - 1];
     links.forEach(function (a) { a.classList.toggle("active", a === current.link); });
   }
