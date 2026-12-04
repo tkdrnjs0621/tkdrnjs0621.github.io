@@ -1,14 +1,3 @@
-// Theme toggle
-(function () {
-  var root = document.documentElement;
-  var button = document.querySelector(".theme-toggle");
-  button.addEventListener("click", function () {
-    var next = root.dataset.theme === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
-    try { localStorage.setItem("theme", next); } catch (e) {}
-  });
-})();
-
 // Publication filter tabs
 (function () {
   var buttons = document.querySelectorAll(".segmented button");
