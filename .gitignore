@@ -1,1 +1,4 @@
 cv/
+cv_build/
+build_cv.sh
+environment_tex.txt
