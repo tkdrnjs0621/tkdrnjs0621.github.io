@@ -106,7 +106,7 @@ p { margin: 0 0 0.9rem; }
 
 .news time, .timeline time {
   flex: none;
-  width: 7.5rem;
+  width: 8.5rem;
   color: var(--muted);
   font-size: 0.92rem;
   font-variant-numeric: tabular-nums;
@@ -121,7 +121,7 @@ p { margin: 0 0 0.9rem; }
 .venue {
   flex: none;
   align-self: flex-start;
-  width: 7.5rem;
+  width: 8.5rem;
   margin-top: 0.15rem;
   padding: 0.15rem 0.5rem;
   border-radius: 4px;
@@ -136,6 +136,7 @@ p { margin: 0 0 0.9rem; }
 .pub-title { font-weight: 600; }
 .pub-authors { color: var(--muted); font-size: 0.94rem; }
 .pub-authors strong { color: var(--text); }
+.pub-meta { color: var(--muted); font-size: 0.9rem; }
 .pub-links { margin-top: 0.25rem !important; font-size: 0.9rem; }
 .pub-links a { margin-right: 0.9rem; }
 
