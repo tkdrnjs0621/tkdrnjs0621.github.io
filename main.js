@@ -28,7 +28,7 @@
   });
 
   function update() {
-    var marker = window.scrollY + 120;
+    var marker = window.scrollY + 80;
     var current = sections[0];
     sections.forEach(function (s) {
       if (s.section.offsetTop <= marker) current = s;

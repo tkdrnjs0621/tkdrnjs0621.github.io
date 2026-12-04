@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,44 +33,22 @@
         advised by Professor <a href="http://ailab.snu.ac.kr/">Sungroh Yoon</a>. I work on <strong>large language models</strong>,
         <strong>spoken language models</strong>, and <strong>information retrieval</strong>.
       </p>
-      <ul class="links">
-        <li><a href="mailto:tkdrnjs0621@gmail.com">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a></li>
-        <li><a href="https://scholar.google.com/citations?user=XCA8UIQAAAAJ">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg>Google Scholar</a></li>
-        <li><a href="https://github.com/tkdrnjs0621">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.500-5-2.500-7-3m14 6v-3.870a3.370 3.370 0 0 0-.940-2.610c3.140-.350 6.440-1.540 6.440-7A5.440 5.440 0 0 0 20 4.770 5.070 5.070 0 0 0 19.910 1S18.730.650 16 2.480a13.380 13.380 0 0 0-7 0C6.270.650 5.090 1 5.090 1A5.070 5.070 0 0 0 5 4.770a5.440 5.440 0 0 0-1.500 3.780c0 5.420 3.300 6.610 6.440 7A3.370 3.370 0 0 0 9 18.130V22"/></svg>GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/tkdrnjs0621/">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a></li>
-      </ul>
+      <p class="links">
+        <a href="mailto:tkdrnjs0621@gmail.com">Email</a> /
+        <a href="https://scholar.google.com/citations?user=XCA8UIQAAAAJ">Google Scholar</a> /
+        <a href="https://github.com/tkdrnjs0621">GitHub</a> /
+        <a href="https://www.linkedin.com/in/tkdrnjs0621/">LinkedIn</a>
+      </p>
     </section>
 
     <!-- ===== Research ===== -->
     <section id="research">
       <h2>Research Interests</h2>
-      <div class="cards">
-        <article class="card">
-          <span class="card-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
-          </span>
-          <h3>Large Language Models</h3>
-          <p>Personalized assistants and agents that adapt to user context and history, and how to evaluate them.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>
-          </span>
-          <h3>Spoken Language Models</h3>
-          <p>Voice interaction models, speaker-aware reasoning, speech translation, and text-to-speech.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.500-4.500"/></svg>
-          </span>
-          <h3>Information Retrieval</h3>
-          <p>Reranking that connects retrieval with reasoning, and retrieval over speech.</p>
-        </article>
-      </div>
+      <ul class="interests">
+        <li><strong>Large Language Models</strong> — personalized assistants and agents that adapt to user context and history, and how to evaluate them.</li>
+        <li><strong>Spoken Language Models</strong> — voice interaction models, speaker-aware reasoning, speech translation, and text-to-speech.</li>
+        <li><strong>Information Retrieval</strong> — reranking that connects retrieval with reasoning, and retrieval over speech.</li>
+      </ul>
     </section>
 
     <!-- ===== Publications ===== -->
@@ -88,67 +66,66 @@
       <ol class="pubs">
         <!-- ----- Selected ----- -->
         <li data-group="selected">
-          <div class="pub-head"><span class="venue preprint">arXiv 2026</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2610.17838">Beyond Fixed Targets: On-Policy One-Shot Speaker Personalization for Autoregressive Text-To-Speech Models</a></p>
           <p class="pub-authors"><strong>Sangkwon Park</strong>, Che Hyun Lee, Heeseung Kim†, Sungroh Yoon†</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2610.17838">arXiv</a></p>
+          <p class="pub-venue">arXiv preprint, 2026</p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2610.17838">arXiv</a>]</p>
         </li>
         <li data-group="selected">
-          <div class="pub-head"><span class="venue preprint">arXiv 2026</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2610.17813">SSEmb: Training a Generalizable Speech Retrieval Model Using Only Automatic Speech Recognition Data</a></p>
           <p class="pub-authors"><strong>Sangkwon Park</strong>, Dongwook Lee, Youngho Cho, Donghun Kang, Heeseung Kim†, Sungroh Yoon†</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2610.17813">arXiv</a></p>
+          <p class="pub-venue">arXiv preprint, 2026</p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2610.17813">arXiv</a>]</p>
         </li>
         <li data-group="selected">
-          <div class="pub-head"><span class="venue">ACL 2026</span></div>
           <p class="pub-title"><a href="https://aclanthology.org/2026.acl-long.1712/">Verbal-R3: Verbal Reranker as the Missing Bridge between Retrieval and Reasoning</a></p>
           <p class="pub-authors"><strong>Sangkwon Park*</strong>, Donghun Kang*, Jisoo Mok†, Sungroh Yoon†</p>
-          <p class="pub-links"><a href="https://aclanthology.org/2026.acl-long.1712/">Paper</a><a href="https://arxiv.org/abs/2605.01399">arXiv</a></p>
+          <p class="pub-venue">ACL 2026</p>
+          <p class="pub-links">[<a href="https://aclanthology.org/2026.acl-long.1712/">Paper</a>] [<a href="https://arxiv.org/abs/2605.01399">arXiv</a>]</p>
         </li>
         <li data-group="selected">
-          <div class="pub-head"><span class="venue">ACL 2025</span></div>
           <p class="pub-title"><a href="https://aclanthology.org/2025.acl-long.504">Exploring the Potential of LLMs as Personalized Assistants: Dataset, Evaluation, and Analysis</a></p>
           <p class="pub-authors">Jisoo Mok*, Ik-hwan Kim*, <strong>Sangkwon Park*</strong>, Sungroh Yoon</p>
-          <p class="pub-links"><a href="https://aclanthology.org/2025.acl-long.504">Paper</a><a href="https://arxiv.org/abs/2506.01262">arXiv</a></p>
+          <p class="pub-venue">ACL 2025</p>
+          <p class="pub-links">[<a href="https://aclanthology.org/2025.acl-long.504">Paper</a>] [<a href="https://arxiv.org/abs/2506.01262">arXiv</a>]</p>
         </li>
 
         <!-- ----- Extended ----- -->
         <li data-group="extended">
-          <div class="pub-head"><span class="venue">EMNLP 2026</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2608.29120">HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding</a></p>
           <p class="pub-authors">Dongwook Lee, <strong>Sangkwon Park</strong>, Eunwoo Song, Che Hyun Lee, Youngho Cho, Junho Kim, June Young Yi, Heeseung Kim†, Sungroh Yoon†</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2608.29120">arXiv</a></p>
+          <p class="pub-venue">EMNLP 2026</p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2608.29120">arXiv</a>]</p>
         </li>
         <li data-group="extended">
-          <div class="pub-head"><span class="venue">EMNLP 2026</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2609.01016">Phrase-Localized Language-Contrastive Guidance: Training-Free Localized Accent Control for Code-Switching Text-to-Speech</a></p>
           <p class="pub-authors">Che Hyun Lee, <strong>Sangkwon Park</strong>, Donghun Kang, Dongwook Lee, Youngho Cho, Heeseung Kim†, Sungroh Yoon†</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2609.01016">arXiv</a></p>
+          <p class="pub-venue">EMNLP 2026</p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2609.01016">arXiv</a>]</p>
         </li>
         <li data-group="extended">
-          <div class="pub-head"><span class="venue">Interspeech 2026</span><span class="badge">Oral</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2606.13121">NaturalFlow: Reducing Disruptive Pauses for Natural Speech Flow in Simultaneous Speech-to-Speech Translation</a></p>
           <p class="pub-authors">Dongwook Lee*, Youngho Cho*, <strong>Sangkwon Park</strong>, Heeseung Kim†, Sungroh Yoon†</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2606.13121">arXiv</a></p>
+          <p class="pub-venue">Interspeech 2026 <span class="badge">(Oral)</span></p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2606.13121">arXiv</a>]</p>
         </li>
         <li data-group="extended">
-          <div class="pub-head"><span class="venue">JCIM 2026</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2611.21276">Classical Structural Priors Improve Neural Molecular Representations in Molecule Language Models</a></p>
           <p class="pub-authors">Donghyeok Lee, <strong>Sangkwon Park</strong>, Munyoung Chang†, Sungroh Yoon†</p>
-          <p class="pub-meta">Journal of Chemical Information and Modeling</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2611.21276">arXiv</a></p>
+          <p class="pub-venue">Journal of Chemical Information and Modeling, 2026</p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2611.21276">arXiv</a>]</p>
         </li>
         <li data-group="extended">
-          <div class="pub-head"><span class="venue preprint">arXiv 2026</span></div>
           <p class="pub-title"><a href="https://arxiv.org/abs/2605.09996">Omni-Persona: Systematic Benchmarking and Improving Omnimodal Personalization</a></p>
           <p class="pub-authors">Yeongtak Oh, Dongwook Lee, <strong>Sangkwon Park</strong>, Heeseung Kim, Sungroh Yoon</p>
-          <p class="pub-links"><a href="https://arxiv.org/abs/2605.09996">arXiv</a></p>
+          <p class="pub-venue">arXiv preprint, 2026</p>
+          <p class="pub-links">[<a href="https://arxiv.org/abs/2605.09996">arXiv</a>]</p>
         </li>
         <li data-group="extended">
-          <div class="pub-head"><span class="venue">Findings of ACL 2025</span></div>
           <p class="pub-title"><a href="https://aclanthology.org/2025.findings-acl.470">Does Your Voice Assistant Remember? Analyzing Conversational Context Recall and Utilization in Voice Interaction Models</a></p>
           <p class="pub-authors">Heeseung Kim*, Che Hyun Lee*, <strong>Sangkwon Park</strong>, Jiheum Yeom, Nohil Park, Sangwon Yu, Sungroh Yoon</p>
-          <p class="pub-links"><a href="https://aclanthology.org/2025.findings-acl.470">Paper</a><a href="https://arxiv.org/abs/2502.19759">arXiv</a></p>
+          <p class="pub-venue">Findings of ACL 2025</p>
+          <p class="pub-links">[<a href="https://aclanthology.org/2025.findings-acl.470">Paper</a>] [<a href="https://arxiv.org/abs/2502.19759">arXiv</a>]</p>
         </li>
       </ol>
     </section>
