@@ -3,11 +3,7 @@
   var root = document.documentElement;
   var button = document.querySelector(".theme-toggle");
   button.addEventListener("click", function () {
-    var current = root.dataset.theme;
-    if (!current) {
-      current = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    }
-    var next = current === "dark" ? "light" : "dark";
+    var next = root.dataset.theme === "dark" ? "light" : "dark";
     root.dataset.theme = next;
     try { localStorage.setItem("theme", next); } catch (e) {}
   });
