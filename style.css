@@ -68,7 +68,9 @@ h2 {
 p { margin: 0 0 0.6rem; }
 
 /* ----- About ----- */
-.hero { padding-top: 2.25rem; }
+.hero { display: flex; gap: 2rem; align-items: flex-start; padding-top: 2.25rem; }
+.hero-text { flex: 1; min-width: 0; }
+.photo { flex: none; width: 160px; height: auto; border: 1px solid var(--line); border-radius: 4px; }
 .links { margin-top: 0.8rem; color: var(--muted); }
 
 /* ----- Publications ----- */
@@ -135,6 +137,8 @@ footer p { margin: 0; }
 @media (max-width: 640px) {
   .site-name { display: none; }
   .tabs { margin-left: 0; }
+  .hero { flex-direction: column-reverse; gap: 1rem; }
+  .photo { width: 130px; }
   .timeline li { flex-direction: column; gap: 0; }
   .timeline time { width: auto; }
 }
